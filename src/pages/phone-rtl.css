@@ -1,0 +1,48 @@
+/* الكونتينر */
+.custom-phone-container {
+  width: 100%;
+  position: relative;
+}
+
+/* الـ input */
+.custom-phone-input {
+  width: 100% !important;
+  height: 52px !important;
+  border-radius: 12px !important;
+  border: 1px solid #e2e8f0 !important; /* slate-200 */
+  font-size: 14px !important;
+  padding-left: 20px !important; /* مساحة للكود */
+  padding-right: 60px !important; /* مساحة للعلم */
+  box-shadow: none !important;
+}
+
+/* مكان العلم + السهم */
+.custom-flag-btn {
+  position: absolute !important;
+  right: 20px !important; /* العلم ناحية اليمين */
+  top: 50% !important;
+  transform: translateY(-50%);
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+/* ترتيب العلم والسهم */
+.custom-flag-btn .selected-flag {
+  display: flex !important;
+  align-items: center !important;
+  flex-direction: row-reverse !important; /* يخلي السهم بعد العلم */
+  gap: 6px;
+}
+
+/* السهم */
+.custom-flag-btn .arrow {
+  border-top: 5px solid #333 !important;
+  border-left: 5px solid transparent !important;
+  border-right: 5px solid transparent !important;
+}
+
+/* دروب داون */
+.custom-dropdown {
+  font-size: 14px !important;
+}

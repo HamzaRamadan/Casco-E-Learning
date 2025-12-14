@@ -1,0 +1,1 @@
+export const API_BASE = import.meta.env.VITE_API_BASE || "http://194.238.22.100:3000/api/v1";

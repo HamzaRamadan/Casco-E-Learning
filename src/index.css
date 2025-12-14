@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: white !important;
+  
+}
+
+/* الخط  للإنجليزي */
+body {
+  font-family: 'Inter', 'Roboto', sans-serif;
+}
+
+
+
+/* الخط العربي */
+body[dir="rtl"] {
+  font-family: 'Noto Sans Arabic', sans-serif;
+  font-weight: 300; /* Light */
+}

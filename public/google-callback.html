@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Google Auth Callback</title>
+</head>
+<body>
+  <script>
+    // ناخد التوكن من الـ query string اللي جاي من الباك إند
+    const params = new URLSearchParams(window.location.search);
+    const token = params.get("token");
+
+    if (token) {
+      console.log("✅ Token received in callback:", token);
+      // نبعت التوكن للـ React app
+      window.opener.postMessage({ token }, window.location.origin);
+      // نقفل البوب أب
+      window.close();
+    } else {
+      document.body.innerHTML = "<h3 style='font-family: sans-serif; color: red;'>Login failed. No token found.</h3>";
+    }
+  </script>
+</body>
+</html>
